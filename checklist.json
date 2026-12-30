@@ -191,7 +191,7 @@
     "P4",
     "☐ Opening DoT",
     "☐ Misery that should've been held to here",
-    "☐ ☐ ☐ ☐ ☐ GC1: Dia +Indulgence +Asylum -> Med3 + Rapture",
+    "☐ ☐ ☐ ☐ ☐ GC1: Dia +Indulgence +Asylum ➜ Med3 + Rapture",
     "☐ ☐ ☐ GC2: Temperance, Med3, Rapture",
     "☐ ☐ ☐ GC3: DoT, Caress, No Med3",
     "☐ ☐ ☐ Antilight: Bell, Med3, Misery while getting to first resolve spot",
@@ -204,14 +204,14 @@
     "☐ start with one blood lily charge",
     "☐ ☐ ☐ Indulgence for UR, assize & rapture",
     "☐ ☐ med3 for first fell forces, rapture for third",
-    "☐ ☐ ☐ misery to get into flood spot, temperance, rapture to heal",
+    "☐ ☐ ☐ ☐ misery to get into flood spot, dia, temperance, rapture to heal",
     "☐ ☐ ☐ ☐ MO1: med3 on second hit, flare tank mits, no Med3 for FF2, bene if war/drk on third hit",
-    "☐ ☐ ☐ ☐ ☐ CT: med3 -> rapture first tower, med1 -> rapture second tower, misery on third tower",
-    "☐ ☐ ☐ UR1: indulgence, rapture, assize",
-    "☐ ☐ Exa: double rapture, misery while getting into position for forsaken",
-    "☐ ☐ ☐ ☐ Pre-forsaken asylum: Dia +temperance +asylum, bell next GCD",
+    "☐ ☐ ☐ ☐ ☐ ☐ CT: dia, med3 ➜ rapture first tower, med1 ➜ rapture second tower, misery on third tower",
+    "☐ ☐ ☐ ☐ UR2: dia, indulgence, rapture, assize",
+    "☐ ☐ ☐ Exa: double rapture, dia on stray entropy, misery while getting into position for forsaken",
+    "☐ ☐ ☐ ☐ Pre-forsaken: Dia +temperance +asylum, bell next GCD",
     "☐ ☐ ☐ ☐ ☐ Forsaken hits: m3 c3 c3 m3+caress",
     "☐ ☐ c3+indulgence",
-    "☐ ☐ ☐ ☐ ☐ m3 c3 c3 c3 nothing"
+    "☐ ☐ ☐ ☐ ☐ m3 c3 c3 c3 dia"
   ]
 }
